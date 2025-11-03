@@ -25,12 +25,23 @@ export default function ContactForm() {
   return (
     <div className="max-w-2xl">
       {/* Contact Info */}
-      <div className="mb-8 text-center">
-        <h3 className="text-2xl font-semibold mb-4 text-gray-800">Get In Touch</h3>
-        <div className="space-y-2 text-gray-600">
-          <p><span className="text-2xl mr-2">👤</span><strong>Name:</strong> K Nikhil</p>
-          <p><span className="text-2xl mr-2">📧</span><strong>Email:</strong> konerunikhil9@gmail.com</p>
-          <p><span className="text-2xl mr-2">📞</span><strong>Phone:</strong> 8688352980</p>
+      <div className="mb-8">
+        <h3 className="text-2xl font-semibold mb-6 text-center text-gray-800">Get In Touch</h3>
+        <div className="bg-white shadow-lg rounded-lg p-6 max-w-md mx-auto">
+          <div className="space-y-4">
+            <div className="flex items-center">
+              <span className="text-lg font-medium text-gray-700 w-16">Name:</span>
+              <span className="text-gray-900">K rohit Sai</span>
+            </div>
+            <div className="flex items-center">
+              <span className="text-lg font-medium text-gray-700 w-16">Email:</span>
+              <span className="text-gray-900">rohitsai20102004@gmail.com</span>
+            </div>
+            <div className="flex items-center">
+              <span className="text-lg font-medium text-gray-700 w-16">Phone:</span>
+              <span className="text-gray-900">9959250096</span>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -39,7 +50,7 @@ export default function ContactForm() {
         <input name="name" value={form.name} onChange={handleChange} placeholder="Your name" className="w-full border p-2 rounded" />
         <input name="email" value={form.email} onChange={handleChange} placeholder="your@email.com" className="w-full border p-2 rounded" />
         <textarea name="message" value={form.message} onChange={handleChange} placeholder="Message" className="w-full border p-2 rounded h-32" />
-        <button type="submit" className="px-4 py-2 bg-primary-500 text-white rounded hover:bg-primary-600 transition duration-300 animate-glow">
+        <button type="submit" className="px-4 py-2 bg-gray-800 text-white rounded hover:bg-gray-900 transition duration-300">
           {status === "loading" ? "Sending…" : "Send message"}
         </button>
         {status === "sent" && <div className="text-green-600">Message sent!</div>}

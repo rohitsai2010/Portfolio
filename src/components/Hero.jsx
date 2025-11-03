@@ -9,12 +9,12 @@ export default function Hero() {
         {/* Profile Image */}
         <img
           src={profilePic}
-          alt="Nikhil's Profile"
+          alt="K rohit Sai's Profile"
           className="w-48 h-48 rounded-full object-cover shadow-2xl border-4 border-cyan-400 mb-8"
         />
         {/* Heading and Intro */}
         <h1 className="text-6xl md:text-7xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent drop-shadow-2xl animate-pulse">
-          Hi Nikhil
+          Hi K rohit Sai
         </h1>
         <p className="text-xl md:text-2xl max-w-3xl leading-relaxed text-gray-300 font-light">
           A passionate Computer Science Engineering student and aspiring software

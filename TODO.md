@@ -1,10 +1,8 @@
-# Portfolio Single-Page Conversion TODO
+# TODO List for Changing Light Blue to Black
 
-## Tasks
-- [x] Modify App.jsx to remove routing and render only Home component
-- [x] Update Home.jsx to include About, Projects, and Contact sections with IDs
-- [x] Update Header.jsx to use anchor links for scrolling navigation
-- [x] Add smooth scrolling behavior to CSS
-- [x] Update Call to Action button to scroll to contact section
-- [ ] Test navigation scrolling to each section
-- [ ] Verify all sections display correctly on the single page
+- [x] Update About section gradient from blue to black in src/pages/Home.jsx
+- [x] Update Education section background from blue to black in src/pages/Home.jsx
+- [x] Update Projects section background from blue to black in src/pages/Home.jsx
+- [x] Update Contact section background from blue to black in src/pages/Home.jsx
+- [x] Update project card backgrounds from blue gradients to black in src/data/projectsData.js
+- [ ] Verify changes by viewing the site at http://localhost:5173/
